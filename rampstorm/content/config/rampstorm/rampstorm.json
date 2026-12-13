@@ -1,11 +1,8 @@
 {
-	"core:rampart" :
-	{
-		"town" : 
-		{
-			"townBackground": "rampstorm/town-screen/background.bmp",
-			"icons" :
-			{
+	"core:rampart" : {
+		"town" : {
+			"townBackground" : "rampstorm/town-screen/background.bmp",
+			"icons" : {
 				"village" : {
 					"normal" : {
 						"small" : "rampstorm/icons/hall-small.bmp",
@@ -27,6 +24,6 @@
 					}
 				}
 			}
-		}	
+		}
 	}
 }

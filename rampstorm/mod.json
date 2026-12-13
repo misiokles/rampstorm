@@ -4,15 +4,20 @@
 	"author" : "",
 	"contact" : "",
 	"version" : "0.2",
-	"modType" : "Town",	
-	"compatibility" :
-	{
+	"modType" : "Town",
+	"compatibility" : {
 		"min" : "1.8.0"
 	},
-	"changelog" :
-    {
-		"0.2" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Updated native terrain configuration."],
-		"0.1"   : [ "Initial release" ]
+	"changelog" : {
+		"0.2" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Updated native terrain configuration."
+		],
+		"0.1" : [
+			"Initial release"
+		]
 	},
-    "factions" : [ "config/rampstorm/rampstorm" ]
+	"factions" : [
+		"config/rampstorm/rampstorm"
+	]
 }
